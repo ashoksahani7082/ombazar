@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#061b1b">
+<meta name="description" content="OmBazar — download the Android app.">
+<title>OmBazar | Official App</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--line:rgba(0,190,178,.34);--accent:#008780;--yellow:#ffd400;--text:#f4fffd;--muted:#b2d0cb}
+*{box-sizing:border-box}html{min-height:100%}
+body{margin:0;min-height:100vh;overflow-x:hidden;display:grid;place-items:center;padding:28px 18px;color:var(--text);font-family:Inter,system-ui,sans-serif;background:radial-gradient(ellipse at 50% 8%,rgba(0,135,128,.24),transparent 38%),radial-gradient(ellipse at 10% 85%,rgba(0,95,88,.24),transparent 34%),linear-gradient(145deg,#04100f 0%,#0b2927 52%,#061311 100%)}
+.ambient{position:fixed;inset:0;pointer-events:none;overflow:hidden}.orb{position:absolute;border-radius:50%;filter:blur(1px);opacity:.5;animation:float 12s ease-in-out infinite}.orb.one{width:230px;height:230px;background:rgba(0,135,128,.18);top:8%;left:-90px}.orb.two{width:300px;height:300px;background:rgba(0,105,98,.18);bottom:-110px;right:-90px;animation-delay:-5s}.orb.three{width:90px;height:90px;background:rgba(255,212,0,.1);top:18%;right:13%}
+@keyframes float{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(18px,-24px,0)}}
+.wrap{width:min(100%,780px);position:relative;z-index:1}.topline{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:34px;color:#b9d9d4;font-size:21px;letter-spacing:4px;text-transform:uppercase;font-weight:800}.topline:before,.topline:after{content:"";height:1px;width:56px;background:linear-gradient(90deg,transparent,var(--accent))}.topline:after{transform:scaleX(-1)}
+.card{position:relative;text-align:center;padding:58px 48px 48px;border-radius:46px;background:linear-gradient(145deg,rgba(0,67,65,.88),rgba(5,29,32,.93));border:1px solid var(--line);box-shadow:0 24px 80px rgba(0,0,0,.48),inset 0 1px rgba(255,255,255,.07);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.card:before{content:"";position:absolute;inset:-1px;border-radius:46px;padding:1px;background:linear-gradient(135deg,rgba(0,190,178,.68),transparent 38%,transparent 68%,rgba(255,212,0,.42));-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.logo-ring{width:250px;height:250px;margin:0 auto 48px;padding:8px;border-radius:50%;background:linear-gradient(145deg,#006d68,#00a69c 45%,#004b49);box-shadow:0 0 0 8px rgba(0,135,128,.12),0 0 28px rgba(0,135,128,.2)}
+.logo-inner{width:100%;height:100%;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#fff,#e4f5f2);overflow:hidden;border:3px solid rgba(255,212,0,.9)}
+.logo-inner span{color:#006d68;font-size:92px;line-height:1;font-weight:900;letter-spacing:-10px;text-shadow:6px 6px 0 rgba(255,212,0,.55);padding-right:10px}
+h1{margin:0;font-size:clamp(38px,7vw,62px);line-height:1.15;letter-spacing:-2px;font-weight:800}h1 span{color:var(--yellow)}
+.subtitle{color:var(--muted);font-size:23px;line-height:1.75;margin:24px auto 38px;max-width:590px}
+.status{display:inline-flex;align-items:center;gap:12px;padding:13px 22px;margin-bottom:40px;border:1px solid rgba(0,190,178,.35);border-radius:40px;color:#d8f5ef;background:rgba(0,135,128,.12);font-size:18px;font-weight:800;letter-spacing:1px;text-transform:uppercase}.dot{width:12px;height:12px;border-radius:50%;background:#ffd400;box-shadow:0 0 10px #ffd400}
+.download{display:flex;justify-content:center;align-items:center;gap:18px;width:100%;min-height:98px;padding:22px 28px;border:2px solid rgba(255,244,180,.85);border-radius:25px;color:#18312e;text-decoration:none;font-size:27px;font-weight:900;letter-spacing:.2px;background:linear-gradient(100deg,#ffd400,#ffe76a);box-shadow:0 9px 28px rgba(255,212,0,.2),inset 0 1px rgba(255,255,255,.65);transition:transform .2s ease,box-shadow .2s ease}
+.download:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(255,212,0,.3)}.download:active{transform:translateY(0)}.download svg{width:30px;height:30px}
+.file-note{margin:20px 0 0;color:#91b1ac;font-size:18px}.divider{height:1px;margin:44px 0 34px;background:linear-gradient(90deg,transparent,rgba(0,190,178,.28),transparent)}
+.steps-title{margin:0 0 24px;color:#e1f4f0;font-size:22px;font-weight:800}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{padding:22px 12px;border:1px solid rgba(0,190,178,.25);border-radius:24px;background:rgba(255,255,255,.025)}.step b{display:grid;place-items:center;width:44px;height:44px;margin:0 auto 14px;border-radius:50%;color:#18312e;background:var(--yellow);font-size:18px}.step span{display:block;color:#b8d1cc;font-size:16px;line-height:1.5}
+footer{text-align:center;margin-top:28px;color:#789b95;font-size:18px;letter-spacing:.2px}
+@media(max-width:600px){body{padding:22px 14px}.topline{font-size:13px;letter-spacing:2.5px;margin-bottom:20px}.card{padding:34px 20px 26px;border-radius:28px}.card:before{border-radius:28px}.logo-ring{width:150px;height:150px;padding:5px;margin-bottom:28px}.logo-inner span{font-size:58px;letter-spacing:-6px;text-shadow:3px 3px 0 rgba(255,212,0,.55)}h1{font-size:36px;letter-spacing:-1px}.subtitle{font-size:15px;margin:14px auto 24px}.status{font-size:11px;padding:9px 14px;margin-bottom:25px;gap:8px}.dot{width:8px;height:8px}.download{min-height:62px;font-size:17px;border-radius:16px;padding:15px 18px;gap:12px}.download svg{width:21px;height:21px}.file-note{font-size:12px;margin-top:13px}.divider{margin:28px 0 22px}.steps-title{font-size:15px;margin-bottom:16px}.steps{gap:8px}.step{padding:14px 6px;border-radius:14px}.step b{width:28px;height:28px;font-size:12px;margin-bottom:9px}.step span{font-size:10px}footer{font-size:11px;margin-top:18px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><i class="orb one"></i><i class="orb two"></i><i class="orb three"></i></div>
+<main class="wrap">
+<div class="topline">Welcome to</div>
+<section class="card">
+<div class="logo-ring"><div class="logo-inner"><span>OB</span></div></div>
+<h1>Om<span>Bazar</span></h1>
+<p class="subtitle">Your app is ready. Download the Android application using the button below.</p>
+<div class="status"><i class="dot"></i> Android app available</div>
+<a class="download" href="./Ombazar.apk" download="Ombazar.apk">
+<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+Download APK
+</a>
+<p class="file-note">Android application package • Direct download</p>
+<div class="divider"></div>
+<p class="steps-title">How to install</p>
+<div class="steps">
+<div class="step"><b>1</b><span>Tap Download APK</span></div>
+<div class="step"><b>2</b><span>Open the downloaded file</span></div>
+<div class="step"><b>3</b><span>Follow install prompt</span></div>
+</div>
+</section>
+<footer>© <span id="year"></span> OmBazar. All rights reserved.</footer>
+</main>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
